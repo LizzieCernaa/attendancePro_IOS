@@ -1,0 +1,146 @@
+/* Tabs */
+"home.tab" = "Home";
+"groups.tab" = "Groups";
+"reports.tab" = "Reports";
+"settings.tab" = "Settings";
+
+/* Common */
+"common.cancel" = "Cancel";
+"common.save" = "Save";
+"common.ok" = "OK";
+"common.delete" = "Delete";
+
+/* Home */
+"home.title" = "Home";
+"home.welcome" = "Welcome!";
+"home.quick_actions" = "Quick actions";
+"home.action.take_attendance" = "Take attendance";
+"home.action.view_reports" = "View reports";
+"home.recent_groups" = "Recent groups";
+"home.empty.title" = "No groups yet";
+"home.empty.subtitle" = "Create your first group to start tracking attendance.";
+"home.empty.cta" = "Create group";
+
+/* Groups */
+"groups.title" = "Groups";
+"groups.search_placeholder" = "Search group or subject";
+"groups.empty.title" = "No groups";
+"groups.empty.subtitle" = "Add a group to register your students.";
+"groups.empty.cta" = "Add group";
+
+"group.section.info" = "Information";
+"group.section.details" = "Details";
+"group.section.actions" = "Actions";
+"group.section.stats" = "Statistics";
+"group.field.name" = "Name";
+"group.field.subject" = "Subject";
+"group.field.schedule" = "Schedule";
+"group.field.description" = "Description";
+"group.add.title" = "New group";
+"group.add.error_title" = "Could not save";
+"group.action.take_attendance" = "Take attendance";
+"group.action.manage_students" = "Manage students";
+"group.stats.students" = "Students";
+"group.stats.records" = "Records";
+"group.stats.created" = "Created";
+
+/* Students */
+"students.title" = "Students";
+"students.search_placeholder" = "Search student";
+"students.empty.title" = "No students";
+"students.empty.subtitle" = "Add students to this group.";
+"students.empty.cta" = "Add student";
+"students.inactive" = "Inactive";
+
+"student.section.photo" = "Photo";
+"student.section.info" = "Information";
+"student.field.name" = "First name";
+"student.field.lastname" = "Last name";
+"student.field.code" = "Code";
+"student.field.email" = "Email (optional)";
+"student.add.title" = "New student";
+"student.add.error_title" = "Could not save";
+
+/* Attendance */
+"attendance.title" = "Attendance";
+"attendance.date" = "Date";
+"attendance.all_present" = "All present";
+"attendance.all_absent" = "All absent";
+"attendance.save" = "Save attendance";
+"attendance.alert_title" = "Attendance";
+"attendance.overwrite" = "Overwrite";
+"attendance.empty.no_students" = "No students";
+"attendance.empty.add_students" = "Add students";
+
+/* Reports */
+"reports.title" = "Reports";
+"reports.section.group" = "Group";
+"reports.section.range" = "Date range";
+"reports.section.stats" = "Statistics";
+"reports.field.group" = "Group";
+"reports.field.group_placeholder" = "Choose a group";
+"reports.field.from" = "From";
+"reports.field.to" = "To";
+"reports.generate_pdf" = "Generate PDF";
+"reports.alert_title" = "Report";
+"reports.no_groups" = "No groups created.";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.section.profile" = "Profile";
+"settings.section.language" = "Language";
+"settings.section.security" = "Security";
+"settings.section.about" = "About";
+"settings.profile" = "Edit profile";
+"settings.language" = "Language";
+"settings.face_id" = "Enable Face ID";
+"settings.about.version" = "Version";
+"settings.about.bundle" = "Bundle ID";
+
+/* Profile */
+"profile.title" = "Profile";
+"profile.section.info" = "Teacher information";
+"profile.field.name" = "First name";
+"profile.field.lastname" = "Last name";
+"profile.field.email" = "Email";
+"profile.field.phone" = "Phone";
+"profile.logout" = "Log out";
+"profile.logout_confirm" = "Log out?";
+
+/* Login */
+"login.alert_title" = "Sign in";
+"login.tagline" = "Attendance management for teachers";
+"login.email" = "Email";
+"login.email_placeholder" = "you@email.com";
+"login.password" = "Password";
+"login.password_placeholder" = "Your password";
+"login.cta" = "Sign in";
+"login.demo_title" = "Demo account";
+"login.demo_fill" = "Use demo credentials";
+"login.no_account" = "No account?";
+"login.register_cta" = "Create one";
+
+/* Register */
+"register.title" = "Create account";
+"register.alert_title" = "Sign up";
+"register.section.account" = "Teacher information";
+"register.section.password" = "Password";
+"register.field.name" = "First name";
+"register.field.lastname" = "Last name";
+"register.field.email" = "Email";
+"register.field.phone" = "Phone (optional)";
+"register.field.password" = "Password (min. 6)";
+"register.field.password_confirm" = "Confirm password";
+"register.password_hint" = "Minimum 6 characters";
+"register.cta" = "Create account";
+
+/* Student photo */
+"student.photo.choose_source" = "Choose photo from";
+"student.photo.camera" = "Camera";
+"student.photo.library" = "Library";
+
+/* Status */
+"status.presente" = "Present";
+"status.ausente" = "Absent";
+"status.tardanza" = "Late";
+"status.justificado" = "Excused";

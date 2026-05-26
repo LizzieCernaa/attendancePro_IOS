@@ -1,0 +1,71 @@
+name: AttendancePro
+options:
+        bundleIdPrefix: com.unicaes
+        deploymentTarget:
+                iOS: "16.0"
+        developmentLanguage: es
+        createIntermediateGroups: true
+        groupSortPosition: top
+
+settings:
+        base:
+                SWIFT_VERSION: "5.9"
+                IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+                ENABLE_USER_SCRIPT_SANDBOXING: NO
+
+targets:
+        AttendancePro:
+                type: application
+                platform: iOS
+                deploymentTarget: "16.0"
+                sources:
+                        - path: AttendancePro
+                          excludes:
+                                  - "Resources/Info.plist"
+                settings:
+                        base:
+                                PRODUCT_BUNDLE_IDENTIFIER: com.unicaes.attendancepro
+                                PRODUCT_NAME: AttendancePro
+                                MARKETING_VERSION: "1.0.0"
+                                CURRENT_PROJECT_VERSION: "1"
+                                TARGETED_DEVICE_FAMILY: "1,2"
+                                INFOPLIST_FILE: AttendancePro/Resources/Info.plist
+                                ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+                                ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+                                CODE_SIGN_STYLE: Automatic
+                                GENERATE_INFOPLIST_FILE: NO
+                                DEVELOPMENT_LANGUAGE: es
+                                CFBundleAllowMixedLocalizations: YES
+                                CLANG_ENABLE_MODULES: YES
+                                SWIFT_ENABLE_EXPLICIT_MODULES: NO
+                        configs:
+                                Debug:
+                                        ENABLE_TESTABILITY: YES
+
+        AttendanceProTests:
+                type: bundle.unit-test
+                platform: iOS
+                deploymentTarget: "16.0"
+                sources:
+                        - path: AttendanceProTests
+                dependencies:
+                        - target: AttendancePro
+                settings:
+                        base:
+                                PRODUCT_BUNDLE_IDENTIFIER: com.unicaes.attendancepro.tests
+                                PRODUCT_NAME: AttendanceProTests
+                                GENERATE_INFOPLIST_FILE: YES
+                                SWIFT_ENABLE_EXPLICIT_MODULES: NO
+                                BUNDLE_LOADER: "$(TEST_HOST)"
+                                TEST_HOST: "$(BUILT_PRODUCTS_DIR)/AttendancePro.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AttendancePro"
+
+schemes:
+        AttendancePro:
+                build:
+                        targets:
+                                AttendancePro: all
+                                AttendanceProTests: [test]
+                test:
+                        targets:
+                                - AttendanceProTests
+                        gatherCoverageData: true

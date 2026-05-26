@@ -1,0 +1,33 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# Generated project
+*.xcodeproj/
+
+# CocoaPods / SPM
+Pods/
+.swiftpm/
+.build/
+
+# Screen recordings / large media
+*.mov
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+*.p12
+*.mobileprovision
+secrets.plist

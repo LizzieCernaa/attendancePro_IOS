@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="22222" systemVersion="23A344" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+        <entity name="Docente" representedClassName="Docente" syncable="YES">
+                <attribute name="apellido" optional="NO" attributeType="String"/>
+                <attribute name="email" optional="NO" attributeType="String"/>
+                <attribute name="fotoPath" optional="YES" attributeType="String"/>
+                <attribute name="id" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+                <attribute name="nombre" optional="NO" attributeType="String"/>
+                <attribute name="passwordHash" optional="YES" attributeType="String"/>
+                <attribute name="telefono" optional="YES" attributeType="String"/>
+                <relationship name="grupos" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="Grupo" inverseName="docente" inverseEntity="Grupo"/>
+        </entity>
+        <entity name="Grupo" representedClassName="Grupo" syncable="YES">
+                <attribute name="activo" optional="NO" attributeType="Boolean" defaultValueString="YES" usesScalarValueType="YES"/>
+                <attribute name="descripcion" optional="YES" attributeType="String"/>
+                <attribute name="fechaCreacion" optional="NO" attributeType="Date" usesScalarValueType="NO"/>
+                <attribute name="horario" optional="YES" attributeType="String"/>
+                <attribute name="id" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+                <attribute name="materia" optional="NO" attributeType="String"/>
+                <attribute name="nombre" optional="NO" attributeType="String"/>
+                <relationship name="docente" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Docente" inverseName="grupos" inverseEntity="Docente"/>
+                <relationship name="estudiantes" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="Estudiante" inverseName="grupo" inverseEntity="Estudiante"/>
+                <relationship name="registros" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="RegistroAsistencia" inverseName="grupo" inverseEntity="RegistroAsistencia"/>
+        </entity>
+        <entity name="Estudiante" representedClassName="Estudiante" syncable="YES">
+                <attribute name="activo" optional="NO" attributeType="Boolean" defaultValueString="YES" usesScalarValueType="YES"/>
+                <attribute name="apellido" optional="NO" attributeType="String"/>
+                <attribute name="codigo" optional="NO" attributeType="String"/>
+                <attribute name="email" optional="YES" attributeType="String"/>
+                <attribute name="fotoPath" optional="YES" attributeType="String"/>
+                <attribute name="id" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+                <attribute name="nombre" optional="NO" attributeType="String"/>
+                <relationship name="grupo" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Grupo" inverseName="estudiantes" inverseEntity="Grupo"/>
+                <relationship name="registros" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="RegistroAsistencia" inverseName="estudiante" inverseEntity="RegistroAsistencia"/>
+        </entity>
+        <entity name="RegistroAsistencia" representedClassName="RegistroAsistencia" syncable="YES">
+                <attribute name="estado" optional="NO" attributeType="String"/>
+                <attribute name="fecha" optional="NO" attributeType="Date" usesScalarValueType="NO"/>
+                <attribute name="horaRegistro" optional="NO" attributeType="Date" usesScalarValueType="NO"/>
+                <attribute name="id" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+                <attribute name="notas" optional="YES" attributeType="String"/>
+                <relationship name="estudiante" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Estudiante" inverseName="registros" inverseEntity="Estudiante"/>
+                <relationship name="grupo" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Grupo" inverseName="registros" inverseEntity="Grupo"/>
+        </entity>
+</model>

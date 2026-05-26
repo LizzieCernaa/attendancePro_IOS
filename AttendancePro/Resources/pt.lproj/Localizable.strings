@@ -1,0 +1,146 @@
+/* Tabs */
+"home.tab" = "Início";
+"groups.tab" = "Grupos";
+"reports.tab" = "Relatórios";
+"settings.tab" = "Configurações";
+
+/* Common */
+"common.cancel" = "Cancelar";
+"common.save" = "Salvar";
+"common.ok" = "OK";
+"common.delete" = "Excluir";
+
+/* Home */
+"home.title" = "Início";
+"home.welcome" = "Bem-vindo!";
+"home.quick_actions" = "Ações rápidas";
+"home.action.take_attendance" = "Registrar presença";
+"home.action.view_reports" = "Ver relatórios";
+"home.recent_groups" = "Grupos recentes";
+"home.empty.title" = "Ainda não há grupos";
+"home.empty.subtitle" = "Crie seu primeiro grupo para começar a registrar presença.";
+"home.empty.cta" = "Criar grupo";
+
+/* Groups */
+"groups.title" = "Grupos";
+"groups.search_placeholder" = "Buscar grupo ou matéria";
+"groups.empty.title" = "Sem grupos";
+"groups.empty.subtitle" = "Adicione um grupo para registrar seus alunos.";
+"groups.empty.cta" = "Adicionar grupo";
+
+"group.section.info" = "Informações";
+"group.section.details" = "Detalhes";
+"group.section.actions" = "Ações";
+"group.section.stats" = "Estatísticas";
+"group.field.name" = "Nome";
+"group.field.subject" = "Matéria";
+"group.field.schedule" = "Horário";
+"group.field.description" = "Descrição";
+"group.add.title" = "Novo grupo";
+"group.add.error_title" = "Não foi possível salvar";
+"group.action.take_attendance" = "Registrar presença";
+"group.action.manage_students" = "Gerenciar alunos";
+"group.stats.students" = "Alunos";
+"group.stats.records" = "Registros";
+"group.stats.created" = "Criado";
+
+/* Students */
+"students.title" = "Alunos";
+"students.search_placeholder" = "Buscar aluno";
+"students.empty.title" = "Sem alunos";
+"students.empty.subtitle" = "Adicione alunos a este grupo.";
+"students.empty.cta" = "Adicionar aluno";
+"students.inactive" = "Inativo";
+
+"student.section.photo" = "Foto";
+"student.section.info" = "Informações";
+"student.field.name" = "Nome";
+"student.field.lastname" = "Sobrenome";
+"student.field.code" = "Código";
+"student.field.email" = "E-mail (opcional)";
+"student.add.title" = "Novo aluno";
+"student.add.error_title" = "Não foi possível salvar";
+
+/* Attendance */
+"attendance.title" = "Presença";
+"attendance.date" = "Data";
+"attendance.all_present" = "Todos presentes";
+"attendance.all_absent" = "Todos ausentes";
+"attendance.save" = "Salvar presença";
+"attendance.alert_title" = "Presença";
+"attendance.overwrite" = "Substituir";
+"attendance.empty.no_students" = "Sem alunos";
+"attendance.empty.add_students" = "Adicionar alunos";
+
+/* Reports */
+"reports.title" = "Relatórios";
+"reports.section.group" = "Grupo";
+"reports.section.range" = "Intervalo de datas";
+"reports.section.stats" = "Estatísticas";
+"reports.field.group" = "Grupo";
+"reports.field.group_placeholder" = "Selecione um grupo";
+"reports.field.from" = "De";
+"reports.field.to" = "Até";
+"reports.generate_pdf" = "Gerar PDF";
+"reports.alert_title" = "Relatório";
+"reports.no_groups" = "Nenhum grupo criado.";
+
+/* Settings */
+"settings.title" = "Configurações";
+"settings.section.profile" = "Perfil";
+"settings.section.language" = "Idioma";
+"settings.section.security" = "Segurança";
+"settings.section.about" = "Sobre";
+"settings.profile" = "Editar perfil";
+"settings.language" = "Idioma";
+"settings.face_id" = "Ativar Face ID";
+"settings.about.version" = "Versão";
+"settings.about.bundle" = "Bundle ID";
+
+/* Profile */
+"profile.title" = "Perfil";
+"profile.section.info" = "Informações do professor";
+"profile.field.name" = "Nome";
+"profile.field.lastname" = "Sobrenome";
+"profile.field.email" = "E-mail";
+"profile.field.phone" = "Telefone";
+"profile.logout" = "Sair";
+"profile.logout_confirm" = "Sair da conta?";
+
+/* Login */
+"login.alert_title" = "Entrar";
+"login.tagline" = "Controle de presença para professores";
+"login.email" = "E-mail";
+"login.email_placeholder" = "voce@email.com";
+"login.password" = "Senha";
+"login.password_placeholder" = "Sua senha";
+"login.cta" = "Entrar";
+"login.demo_title" = "Conta demo";
+"login.demo_fill" = "Usar credenciais demo";
+"login.no_account" = "Não tem conta?";
+"login.register_cta" = "Criar uma";
+
+/* Register */
+"register.title" = "Criar conta";
+"register.alert_title" = "Cadastro";
+"register.section.account" = "Informações do professor";
+"register.section.password" = "Senha";
+"register.field.name" = "Nome";
+"register.field.lastname" = "Sobrenome";
+"register.field.email" = "E-mail";
+"register.field.phone" = "Telefone (opcional)";
+"register.field.password" = "Senha (mín. 6)";
+"register.field.password_confirm" = "Confirmar senha";
+"register.password_hint" = "Mínimo de 6 caracteres";
+"register.cta" = "Criar conta";
+
+/* Student photo */
+"student.photo.choose_source" = "Escolher foto de";
+"student.photo.camera" = "Câmera";
+"student.photo.library" = "Galeria";
+
+/* Status */
+"status.presente" = "Presente";
+"status.ausente" = "Ausente";
+"status.tardanza" = "Atrasado";
+"status.justificado" = "Justificado";
